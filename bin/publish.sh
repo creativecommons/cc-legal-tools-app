@@ -51,6 +51,6 @@ check_docker
 
 print_header 'Django publish'
 # shellcheck disable=SC2068
-docker compose exec --user=cc app python manage.py publish -v2 ${@} \
+docker compose exec --user=cc app python manage.py publish -v2 ${@:-} \
     || error_exit "exit status ${?}"
 echo
