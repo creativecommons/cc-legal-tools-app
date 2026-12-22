@@ -1,10 +1,18 @@
 # cc-legal-tools-app
 
+> [!IMPORTANT]
+> **Looking for a Creative Commons license or public domain tool?** Visit
+> [Share Your Work](https://creativecommons.org/share-your-work/) to choose and
+> use a CC license or tool for your work. This repository is for developers,
+> contributors, and maintainers working on the underlying software—it is not
+> the main Creative Commons website.
+
 **Creative Commons (CC) Legal Tools Application.** This repository contains the
 application that manages the license tools and public domain tools (static
 HTML, internationalization and localization files, etc.). It consumes and
 generates data in the [creativecommons/cc-legal-tools-data][repodata]
-repository.
+repository, and essentially generates the pages published at
+[creativecommons.org/licenses](https://creativecommons.org/licenses/).
 
 [repodata]:https://github.com/creativecommons/cc-legal-tools-data
 
